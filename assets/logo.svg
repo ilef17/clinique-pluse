@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" width="280" height="56">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#B9A6F0"/><stop offset="1" stop-color="#F4A6C3"/></linearGradient></defs>
+  <path d="M28 49C10 36 4 28 4 19 4 11 10 6 17 6c5 0 9 3 11 7 2-4 6-7 11-7 7 0 13 5 13 13 0 9-6 17-24 30z" fill="url(#g)"/>
+  <path d="M12 26h10l4-9 6 17 4-8h8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="66" y="37" font-family="Nunito, Arial, sans-serif" font-weight="800" font-size="25" fill="#6F5BB8">Clinique Pulse</text>
+</svg>

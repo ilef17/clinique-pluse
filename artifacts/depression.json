@@ -1,0 +1,114 @@
+{
+ "baseline": {
+  "Gender": "Female",
+  "Age": 23.0,
+  "Family_background": "Middle class",
+  "Relationship_status": "Single",
+  "Marital_status": "Unmarried",
+  "Living_style": "Bachelor",
+  "Current_semester": 5.0,
+  "CGPA": 17.450000000000003,
+  "friend_circle": "oui",
+  "Health_condition": "Normal",
+  "Cost_without_study": 9500.0,
+  "Home_division": "Dhaka"
+ },
+ "metrics": {
+  "n": 4464,
+  "n_test": 893,
+  "auc": 0.999770290964778,
+  "accuracy": 0.9944008958566629,
+  "sensibilite": 0.9833333333333333,
+  "precision": 0.9957805907172996,
+  "f1": 0.989517819706499,
+  "auc_cv": 0.9995672181360385,
+  "auc_baseline_lr": 0.9932937723328228,
+  "auc_sans_sante": 0.7407004268986693
+ },
+ "importance": {
+  "auc_ref": 0.999770290964778,
+  "items": [
+   {
+    "feature": "Health_condition",
+    "importance": 0.40779287901990824,
+    "std": 0.02249477843153765,
+    "label": "État de santé"
+   },
+   {
+    "feature": "Relationship_status",
+    "importance": 0.040034456355283354,
+    "std": 0.00430728810306377,
+    "label": "Situation amoureuse"
+   },
+   {
+    "feature": "CGPA",
+    "importance": 0.007152884124553371,
+    "std": 0.0009003496644031238,
+    "label": "Moyenne"
+   },
+   {
+    "feature": "friend_circle",
+    "importance": 0.0070941807044410995,
+    "std": 0.0008867200013727753,
+    "label": "Cercle d'amis"
+   },
+   {
+    "feature": "Marital_status",
+    "importance": 0.006573506891271119,
+    "std": 0.0010669609126901806,
+    "label": "Situation matrimoniale"
+   },
+   {
+    "feature": "Family_background",
+    "importance": 0.0020176110260337497,
+    "std": 0.00030573053717316916,
+    "label": "Milieu familial"
+   },
+   {
+    "feature": "Current_semester",
+    "importance": 0.0010706993363961636,
+    "std": 0.00025489385426807334,
+    "label": "Semestre"
+   },
+   {
+    "feature": "Living_style",
+    "importance": 0.00046962736089841697,
+    "std": 3.089259427491167e-05,
+    "label": "Logement"
+   },
+   {
+    "feature": "Home_division",
+    "importance": 0.00016972945380298033,
+    "std": 0.00010810525055921435,
+    "label": "Région d'origine"
+   },
+   {
+    "feature": "Cost_without_study",
+    "importance": 9.3159775395657e-05,
+    "std": 1.831636050845058e-05,
+    "label": "Dépenses hors études"
+   },
+   {
+    "feature": "Age",
+    "importance": 7.529351710058307e-05,
+    "std": 6.865225960345609e-05,
+    "label": "Âge"
+   },
+   {
+    "feature": "Gender",
+    "importance": 4.4408920985006264e-17,
+    "std": 1.0677131527948797e-05,
+    "label": "Genre"
+   }
+  ]
+ },
+ "prevalence": 0.26904121863799285,
+ "caveat": "La variable « état de santé » (Health_condition) sépare presque parfaitement les deux classes (Critique : 100 % de cas, Bon : 0 %). Sans elle, l'AUC chute à environ 0.74. Le jeu de données semble synthétique : à interpréter avec prudence.",
+ "_versions": {
+  "sklearn": "1.9.1",
+  "numpy": "2.5.3",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.7.0"
+ },
+ "_schema": 3
+}

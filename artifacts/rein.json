@@ -1,0 +1,198 @@
+{
+ "baseline": {
+  "age": 55.0,
+  "bp": 80.0,
+  "sg": 1.02,
+  "al": 0.0,
+  "su": 0.0,
+  "bgr": 121.0,
+  "bu": 42.0,
+  "sc": 1.3,
+  "sod": 138.0,
+  "pot": 4.4,
+  "hemo": 12.649999999999999,
+  "pcv": 40.0,
+  "wbcc": 8000.0,
+  "rbcc": 4.8,
+  "rbc": "normal",
+  "pc": "normal",
+  "pcc": "notpresent",
+  "ba": "notpresent",
+  "htn": "non",
+  "dm": "non",
+  "cad": "non",
+  "appet": "good",
+  "pe": "non",
+  "ane": "non"
+ },
+ "metrics": {
+  "n": 400,
+  "n_test": 80,
+  "accuracy": 0.9875,
+  "balanced_accuracy": 0.99,
+  "f1_macro": 0.9867527736380195,
+  "sensibilite": 0.98,
+  "specificite": 1.0,
+  "auc": 1.0,
+  "cv_accuracy": 0.990625,
+  "cv_std": 0.012499999999999999,
+  "architecture": "1 couche cachée · 15 neurones · sigmoïde · Adam · α=1e-2"
+ },
+ "importance": {
+  "auc_ref": 1.0,
+  "items": [
+   {
+    "feature": "sg",
+    "importance": 0.018133333333333314,
+    "std": 0.00724676172890733,
+    "label": "Densité urinaire"
+   },
+   {
+    "feature": "pot",
+    "importance": 0.01200000000000001,
+    "std": 0.007167829363048327,
+    "label": "Potassium"
+   },
+   {
+    "feature": "al",
+    "importance": 0.003999999999999981,
+    "std": 0.003373096170846273,
+    "label": "Albumine urinaire"
+   },
+   {
+    "feature": "hemo",
+    "importance": 0.0031999999999999806,
+    "std": 0.0020827332469083967,
+    "label": "Hémoglobine"
+   },
+   {
+    "feature": "rbcc",
+    "importance": 0.00306666666666664,
+    "std": 0.0020483055327649505,
+    "label": "Globules rouges"
+   },
+   {
+    "feature": "pcv",
+    "importance": 0.002799999999999958,
+    "std": 0.0017587874611030272,
+    "label": "Hématocrite"
+   },
+   {
+    "feature": "dm",
+    "importance": 0.002266666666666639,
+    "std": 0.00149666295470955,
+    "label": "Diabète"
+   },
+   {
+    "feature": "sc",
+    "importance": 0.0021333333333332983,
+    "std": 0.00135973853695807,
+    "label": "Créatinine"
+   },
+   {
+    "feature": "appet",
+    "importance": 0.0015999999999999793,
+    "std": 0.0003265986323711088,
+    "label": "Appétit"
+   },
+   {
+    "feature": "su",
+    "importance": 0.0014666666666666383,
+    "std": 0.0008844332774280895,
+    "label": "Sucre urinaire"
+   },
+   {
+    "feature": "bgr",
+    "importance": 0.0010666666666666602,
+    "std": 0.0009043106644167011,
+    "label": "Glycémie"
+   },
+   {
+    "feature": "sod",
+    "importance": 0.0009333333333333193,
+    "std": 0.0005333333333333135,
+    "label": "Sodium"
+   },
+   {
+    "feature": "age",
+    "importance": 0.0006666666666666598,
+    "std": 0.000596284793999928,
+    "label": "Âge"
+   },
+   {
+    "feature": "pe",
+    "importance": 0.000533333333333319,
+    "std": 0.0006531972647421632,
+    "label": "Œdème des pieds"
+   },
+   {
+    "feature": "bu",
+    "importance": 0.0002666666666666817,
+    "std": 0.00032659863237110887,
+    "label": "Urée sanguine"
+   },
+   {
+    "feature": "htn",
+    "importance": 0.0002666666666666817,
+    "std": 0.0003265986323711088,
+    "label": "Hypertension"
+   },
+   {
+    "feature": "bp",
+    "importance": 0.00013333333333334085,
+    "std": 0.0002666666666666817,
+    "label": "Tension diastolique"
+   },
+   {
+    "feature": "pc",
+    "importance": 0.00013333333333334085,
+    "std": 0.0002666666666666817,
+    "label": "Cellules de pus"
+   },
+   {
+    "feature": "ane",
+    "importance": 0.00013333333333334085,
+    "std": 0.0002666666666666817,
+    "label": "Anémie"
+   },
+   {
+    "feature": "wbcc",
+    "importance": 0.0,
+    "std": 0.0,
+    "label": "Globules blancs"
+   },
+   {
+    "feature": "rbc",
+    "importance": 0.0,
+    "std": 0.0,
+    "label": "Hématies urinaires"
+   },
+   {
+    "feature": "pcc",
+    "importance": 0.0,
+    "std": 0.0,
+    "label": "Amas de pus"
+   },
+   {
+    "feature": "ba",
+    "importance": 0.0,
+    "std": 0.0,
+    "label": "Bactéries"
+   },
+   {
+    "feature": "cad",
+    "importance": 0.0,
+    "std": 0.0,
+    "label": "Maladie coronarienne"
+   }
+  ]
+ },
+ "prevalence": 0.625,
+ "_versions": {
+  "sklearn": "1.9.1",
+  "numpy": "2.5.3",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.7.0"
+ },
+ "_schema": 3
+}

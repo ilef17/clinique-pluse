@@ -1,0 +1,22 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+# Thème pastel (clair). Les bulles, cartes et animations sont dans style.py.
+[theme]
+base = "light"
+primaryColor = "#8E7CC3"
+backgroundColor = "#FBF7FF"
+secondaryBackgroundColor = "#F3EDFF"
+textColor = "#3B3558"
+borderColor = "#ECE6FA"
+font = "Nunito:https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap"
+baseRadius = "16px"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#F7F2FF"
+secondaryBackgroundColor = "#EFE7FF"
+textColor = "#3B3558"

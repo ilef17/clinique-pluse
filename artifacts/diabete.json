@@ -1,0 +1,158 @@
+{
+ "baseline": {
+  "time_in_hospital": 4.0,
+  "num_lab_procedures": 44.0,
+  "num_procedures": 1.0,
+  "num_medications": 15.0,
+  "number_outpatient": 0.0,
+  "number_emergency": 0.0,
+  "number_inpatient": 0.0,
+  "number_diagnoses": 8.0,
+  "age_years": 65.0,
+  "gender": "Female",
+  "admission_type": "urgence",
+  "discharge": "domicile",
+  "diag_group": "Circulatoire",
+  "A1Cresult": "non_fait",
+  "max_glu_serum": "non_fait",
+  "insulin": "No",
+  "change": "No",
+  "diabetesMed": "Yes"
+ },
+ "metrics": {
+  "n": 99340,
+  "n_patients": 69987,
+  "n_test": 19773,
+  "prevalence": 0.1138916851218039,
+  "roc_auc": 0.667340569012756,
+  "pr_auc": 0.21912266993582663,
+  "recall": 0.5877896613190731,
+  "precision": 0.1755389938780942,
+  "seuil_depistage": 0.5004910826683044,
+  "p_q30": 0.07251908630132675,
+  "p_q75": 0.1551724076271057,
+  "p_q95": 0.2669376730918884
+ },
+ "importance": {
+  "auc_ref": 0.6522887432196344,
+  "items": [
+   {
+    "feature": "number_inpatient",
+    "importance": 0.06765007532904717,
+    "std": 0.0018645256494561294,
+    "label": "Hospitalisations (1 an)"
+   },
+   {
+    "feature": "discharge",
+    "importance": 0.043512169109452214,
+    "std": 0.007421268395905689,
+    "label": "Destination de sortie"
+   },
+   {
+    "feature": "diag_group",
+    "importance": 0.012107029827460702,
+    "std": 0.0030625986742375336,
+    "label": "Diagnostic principal"
+   },
+   {
+    "feature": "number_diagnoses",
+    "importance": 0.006005144729330743,
+    "std": 7.270458521323075e-05,
+    "label": "Nombre de diagnostics"
+   },
+   {
+    "feature": "age_years",
+    "importance": 0.0035863622314670587,
+    "std": 0.002539318050582083,
+    "label": "Âge"
+   },
+   {
+    "feature": "num_lab_procedures",
+    "importance": 0.003575522208974354,
+    "std": 0.00178605948962287,
+    "label": "Examens de labo"
+   },
+   {
+    "feature": "number_emergency",
+    "importance": 0.003246495643905186,
+    "std": 0.0011680132776418762,
+    "label": "Passages aux urgences (1 an)"
+   },
+   {
+    "feature": "number_outpatient",
+    "importance": 0.0027146513470733455,
+    "std": 0.00017107942123206383,
+    "label": "Consultations externes (1 an)"
+   },
+   {
+    "feature": "insulin",
+    "importance": 0.001975252501927427,
+    "std": 0.001014872404073614,
+    "label": "Insuline"
+   },
+   {
+    "feature": "diabetesMed",
+    "importance": 0.0018272725310095976,
+    "std": 0.00044972324740757264,
+    "label": "Traitement antidiabétique"
+   },
+   {
+    "feature": "num_procedures",
+    "importance": 0.001379096811147858,
+    "std": 0.0014641353621537437,
+    "label": "Actes réalisés"
+   },
+   {
+    "feature": "change",
+    "importance": 0.0011533237376362508,
+    "std": 0.0005432252404754407,
+    "label": "Changement de traitement"
+   },
+   {
+    "feature": "gender",
+    "importance": 0.0008257091082698084,
+    "std": 0.0002683506897590411,
+    "label": "Genre"
+   },
+   {
+    "feature": "A1Cresult",
+    "importance": 0.00028571202141203234,
+    "std": 0.0007754451641188852,
+    "label": "HbA1c"
+   },
+   {
+    "feature": "admission_type",
+    "importance": 0.0002468154701150693,
+    "std": 0.0008962826825200057,
+    "label": "Mode d'admission"
+   },
+   {
+    "feature": "max_glu_serum",
+    "importance": -3.5207299944328696e-05,
+    "std": 0.00013405035902822174,
+    "label": "Glycémie sérique max"
+   },
+   {
+    "feature": "time_in_hospital",
+    "importance": -0.001523159799147929,
+    "std": 0.001922411047144773,
+    "label": "Durée du séjour"
+   },
+   {
+    "feature": "num_medications",
+    "importance": -0.0027095501600178005,
+    "std": 0.0017620468584291639,
+    "label": "Médicaments"
+   }
+  ]
+ },
+ "prevalence": 0.1138916851218039,
+ "caveat": "Prédire une réadmission à 30 jours est difficile (AUC ≈ 0,65) : ce score aide à prioriser le suivi, il ne prédit pas un événement certain.",
+ "_versions": {
+  "sklearn": "1.9.1",
+  "numpy": "2.5.3",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.7.0"
+ },
+ "_schema": 3
+}

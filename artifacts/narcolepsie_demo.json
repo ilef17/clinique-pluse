@@ -1,0 +1,136 @@
+{
+ "baseline": {
+  "age": 35.0,
+  "sexe": "F",
+  "epworth": 11.0,
+  "attaques_par_jour": 1.0,
+  "siestes_reposantes": "oui",
+  "cataplexie": "jamais",
+  "hallucinations": "non",
+  "paralysie_sommeil": "non",
+  "automatismes": "non",
+  "sommeil_fragmente": "non",
+  "duree_nuit": 7.3,
+  "latence_min": 12.0,
+  "imc": 26.6,
+  "ronflements": "non",
+  "antecedents_familiaux": "non"
+ },
+ "mode": "demo",
+ "metrics": {
+  "n": 3000,
+  "n_test": 600,
+  "prevalence": 0.304,
+  "accuracy": 0.9783333333333334,
+  "precision": 0.9668508287292817,
+  "sensibilite": 0.9615384615384616,
+  "f1": 0.9641873278236914,
+  "auc": 0.9971344445028656,
+  "auc_regression_logistique": 0.9980282875019717,
+  "architecture": "MLP 64-32-16 · ReLU · Adam · L2 1e-4 · arrêt précoce"
+ },
+ "importance": {
+  "auc_ref": 0.9971344445028656,
+  "items": [
+   {
+    "feature": "latence_min",
+    "importance": 0.03256480361743521,
+    "std": 0.0087742701795596,
+    "label": "Délai d'endormissement"
+   },
+   {
+    "feature": "attaques_par_jour",
+    "importance": 0.02235396182764606,
+    "std": 0.0024289221721875702,
+    "label": "Attaques de sommeil / jour"
+   },
+   {
+    "feature": "cataplexie",
+    "importance": 0.013604816236395223,
+    "std": 0.00097707146892591,
+    "label": "Cataplexie"
+   },
+   {
+    "feature": "epworth",
+    "importance": 0.011843419738156636,
+    "std": 0.0019107963828431608,
+    "label": "Score d'Epworth"
+   },
+   {
+    "feature": "siestes_reposantes",
+    "importance": 0.003572743046427296,
+    "std": 0.001545464876791917,
+    "label": "Siestes réparatrices"
+   },
+   {
+    "feature": "hallucinations",
+    "importance": 0.0030653556969346906,
+    "std": 0.0006993896430803478,
+    "label": "Hallucinations à l'endormissement"
+   },
+   {
+    "feature": "paralysie_sommeil",
+    "importance": 0.00248172879751829,
+    "std": 0.0007296650599303538,
+    "label": "Paralysie du sommeil"
+   },
+   {
+    "feature": "age",
+    "importance": 0.0018507807981492652,
+    "std": 0.0009204854618098364,
+    "label": "Âge"
+   },
+   {
+    "feature": "duree_nuit",
+    "importance": 0.0013907145486093508,
+    "std": 0.0008205272604431698,
+    "label": "Durée de sommeil nocturne"
+   },
+   {
+    "feature": "automatismes",
+    "importance": 0.000772911299227097,
+    "std": 0.00029794251152018395,
+    "label": "Gestes automatiques"
+   },
+   {
+    "feature": "imc",
+    "importance": 0.0007650244492350078,
+    "std": 0.00041345619555803,
+    "label": "IMC"
+   },
+   {
+    "feature": "sommeil_fragmente",
+    "importance": 0.0005494505494505475,
+    "std": 0.00024229165376716874,
+    "label": "Sommeil nocturne fragmenté"
+   },
+   {
+    "feature": "sexe",
+    "importance": 0.0003864556496135707,
+    "std": 0.00023227186088767033,
+    "label": "Sexe"
+   },
+   {
+    "feature": "antecedents_familiaux",
+    "importance": 0.00011567379988428606,
+    "std": 0.00014069181513496875,
+    "label": "Antécédents familiaux"
+   },
+   {
+    "feature": "ronflements",
+    "importance": 6.572374993427666e-05,
+    "std": 0.00034628371292704804,
+    "label": "Ronflements"
+   }
+  ]
+ },
+ "prevalence": 0.304,
+ "caveat": "MODE DÉMO : ce modèle est entraîné sur des données SIMULÉES à partir de connaissances cliniques générales. Ses performances ne prouvent rien. Déposez `narkolepsi_dataset.csv` dans `data/` puis `python train_all.py` pour l'entraîner sur vos vraies données.",
+ "_versions": {
+  "sklearn": "1.9.1",
+  "numpy": "2.5.3",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.7.0"
+ },
+ "_schema": 3
+}
