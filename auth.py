@@ -24,7 +24,14 @@ _SCRYPT = dict(n=2**14, r=8, p=1, dklen=32)
 
 
 def doctor_code() -> str:
-    return os.environ.get("DOCTOR_CODE", "PULSE-MEDECIN")
+    """Code d'invitation des médecins : variable d'environnement, sinon Secrets Streamlit, sinon valeur par défaut."""
+    code = os.environ.get("DOCTOR_CODE")
+    if not code:
+        try:
+            code = st.secrets.get("DOCTOR_CODE")
+        except Exception:  # pas de fichier secrets.toml
+            code = None
+    return str(code) if code else "PULSE-MEDECIN"
 
 
 def _hash(password: str, salt: bytes | None = None) -> str:
